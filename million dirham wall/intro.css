@@ -1,0 +1,77 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f2f2f2;
+  overflow-x: hidden;
+}
+
+.intro-slide {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  max-width: 600px;
+  margin: 100px auto;
+}
+
+.intro-slide.active {
+  display: flex;
+}
+
+.intro-slide img {
+  width: 300px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.intro-slide p {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+button,
+a.btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #222;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+button:hover,
+a.btn:hover {
+  background-color: #444;
+}
+
+/* For final slide buttons */
+#final-slide .button-group {
+  margin: 0 auto;
+}
+
+#final-slide .button-group a {
+  background-color: #28a745;
+  margin-bottom: 10px;
+}
+
+#final-slide .button-group a:hover {
+  background-color: #218838;
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Buy Pixels – Million Dirham Homepage</title>
+  <link rel="stylesheet" href="buy.css">
+</head>
+<body>
+  <header>
+    <div class="logo-nav">
+    <a href="index.html">
+      <img src="images/Kuwait_airport.png" lt="Million Dirham Ads Logo" class="logo">
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Homepage</a></li>
+        <li><a href="buy.html">Buy Pixel</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="#">Pixel List</a></li>
+        <li><a href="#">Tell a Friend</a></li>
+        <li><a href="#">Contact Me</a></li>
+        <li><a href="http://eelslap.com/" target="_blank" rel="noopener noreferrer">Stress Relief</a></li>
+      </ul>
+    </nav>
+  </div>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Advertise Your Brand!</h2>
+      <p>Fill out the form to reserve your space on the homepage. Minimum block: 5×5 pixels.</p>
+
+      <form id="pixelForm" action="https://formspree.io/f/mzzvgeyq" method="POST" enctype="multipart/form-data">
+        <label>Business / Brand Name:
+          <input type="text" name="name" required>
+        </label>
+
+        <label>Website URL:
+          <input type="url" name="url" required>
+        </label>
+
+        <label>Upload Ad Image (JPG/PNG):
+          <input type="file" name="image" accept="image/png, image/jpeg" required>
+        </label>
+
+        <label>Tooltip / Hover Text:
+          <input type="text" name="tooltip" maxlength="50">
+        </label>
+
+        <label>Select Block Size:
+          <select name="size" id="pixelSize" onchange="calculatePrice()" required>
+            <option value="">Select size</option>
+            <option value="25">5×5 (25 pixels)</option>
+            <option value="100">10×10 (100 pixels)</option>
+            <option value="225">15×15 (225 pixels)</option>
+          </select>
+        </label>
+
+        <div class="price-box">
+          <strong>Total Price: </strong><span id="price">AED 0</span>
+        </div>
+
+        <label>Your Email:
+          <input type="email" name="email" required>
+        </label>
+
+        <label>Message (optional):
+          <textarea name="message"></textarea>
+        </label>
+
+        <input type="hidden" name="_redirect" value="thankyou.html">
+        <button type="submit">Submit Request</button>
+      </form>
+
+      <p class="contact-note">
+        Need help? Email us at <a href="mailto:milliondirhamads@gmail.com">milliondirhamads@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <script>
+    function calculatePrice() {
+      const size = document.getElementById("pixelSize").value;
+      const price = size * 1; // 1 AED per pixel
+      document.getElementById("price").textContent = "AED " + price;
+    }
+  </script>
+
+<footer class="site-footer">
+  <p>
+    © 2025 Million Dirham Ads. All rights reserved. Not responsible for the content of external sites. All images are © their respective owners.
+  </p>
+</footer>
+
+
+</body>
+</html>
